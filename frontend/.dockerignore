@@ -1,0 +1,14 @@
+node_modules
+dist
+.prerender
+.git
+.agents
+.codex
+.env
+.env.*
+*.log
+*.tsbuildinfo
+coverage
+*.pem
+*.key
+*service-account*.json

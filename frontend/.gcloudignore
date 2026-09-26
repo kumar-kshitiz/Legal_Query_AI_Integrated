@@ -1,0 +1,14 @@
+.gcloudignore
+.git
+.gitignore
+node_modules
+dist
+.prerender
+.env
+.env.*
+*.log
+*.tsbuildinfo
+coverage
+*.pem
+*.key
+*service-account*.json

@@ -1,0 +1,5 @@
+node_modules/
+dist/
+.env
+# Temporary server bundle used to generate public HTML
+.prerender/
